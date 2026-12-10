@@ -2,7 +2,7 @@
 
 **AI researcher and developer** · PhD candidate in computer vision at Télécom Paris (Institut Polytechnique de Paris)
 
-I'm always eager to explore new ideas, and just as happy to put the ones that already work into production. Understanding the mechanisms behind how things work is one of my passions. Many subjects interest me, but social impact matters most: that's why medical imaging was my first choice, and why agriculture and other socially useful applications are fields I'd love to work in too.
+I like both sides of AI: exploring new ideas in research, and putting the ones that work into production. In research, I care about understanding why a method works or fails, not only whether it does. I want my work to have a social impact: that's what led me to medical imaging, and why agriculture and other fields where AI can help people interest me just as much.
 
 ## What I work on
 
